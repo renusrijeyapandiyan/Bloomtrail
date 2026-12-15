@@ -1,0 +1,4 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { color: #3d3731; -webkit-font-smoothing: antialiased;
+  background: radial-gradient(circle at 12% 8%, #e3ebdf 0, transparent 38%), radial-gradient(circle at 92% 90%, #f6e4da 0, transparent 40%), #faf7f2; background-attachment: fixed; }
+input, select, textarea { @apply w-full rounded-lg border border-stone-200 bg-white px-3 py-2 text-sm outline-none transition focus:border-brand-400 focus:ring-4 focus:ring-brand-100; }
